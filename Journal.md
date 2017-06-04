@@ -1,4 +1,17 @@
-## 2017-05-14: Kickoff-Event
+## 2017-05-28: Talking Postgres (Week 3)
+
+### Actions taken
+- Initial database setup using [Sequelize](http://docs.sequelizejs.com/) and [Passport](http://passportjs.org/) has been created
+
+## 2017-05-21: Taking stock (Week 2)
+
+### Actions taken
+- Setup script for existing database (MySQL) has been created
+- Existing database structure has been reverse engineered
+- Entity–relationship model of existing MySQL schemata has been created
+- Build scripts have been improved (including live reloading of backend & frontend components during development)
+
+## 2017-05-14: Kickoff meeting (Week 1)
 
 ### Key decisions
 - Building everything (backend + frontend) with [TypeScript](https://www.typescriptlang.org/) to support a homogeneous development environment.
