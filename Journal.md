@@ -14,7 +14,7 @@
 ### Actions taken
 - Setup script for existing database (MySQL) has been created
 - Existing database structure has been reverse engineered
-- Entity–relationship model of existing MySQL schemata has been created
+- Entity Relationship Diagram (ERD) of existing MySQL schemata has been created
 - Build scripts have been improved (including live reloading of backend & frontend components during development)
 
 ## 2017-05-14: Kickoff meeting (Week 1)
