@@ -1,7 +1,13 @@
+## 2017-06-04 Data Transfer Objects (Week 4)
+
+### Actions taken
+- Built user authentication
+- Mocked legacy endpoint for categories
+
 ## 2017-05-28: Talking Postgres (Week 3)
 
 ### Actions taken
-- Initial database setup using [Sequelize](http://docs.sequelizejs.com/) and [Passport](http://passportjs.org/) has been created
+- Initial SQLite database setup using [Sequelize](http://docs.sequelizejs.com/) and [Passport](http://passportjs.org/) has been created
 
 ## 2017-05-21: Taking stock (Week 2)
 
