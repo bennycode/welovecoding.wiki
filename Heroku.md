@@ -4,8 +4,10 @@
 
 **Create database**
 
+Note: `hobby-dev` is the name of the database plan (hobby means "free")
+
 ```bash
-heroku addons:create heroku-postgresql:welovecoding --app welovecoding
+heroku addons:create heroku-postgresql:hobby-dev --app welovecoding
 ```
 
 ## Debugging
