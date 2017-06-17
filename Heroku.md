@@ -2,7 +2,7 @@
 
 ### Postgres
 
-**Create database**
+**Create database #1**
 
 Note: `hobby-dev` is the name of the database plan (hobby means "free")
 
