@@ -1,3 +1,13 @@
+## Database
+
+### Postgres
+
+**Create database**
+
+```bash
+heroku addons:create heroku-postgresql:welovecoding --app welovecoding
+```
+
 ## Debugging
 
 - [View logs](https://devcenter.heroku.com/articles/logging#view-logs)
@@ -5,13 +15,13 @@
 **Get real-time log stream**
 
 ```bash
-heroku logs --app=welovecoding --source app --tail
+heroku logs --source app --tail --app=welovecoding
 ```
 
 **Get latest log**
 
 ```bash
-heroku logs --app=welovecoding --tail
+heroku logs --tail --app=welovecoding
 ```
 
 ## Environment variables
