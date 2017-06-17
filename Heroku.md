@@ -27,3 +27,6 @@ heroku run printenv --app welovecoding
 ```bash
 heroku config:get CONFIG-VAR-NAME -s  >> .env
 ```
+
+## Scaling
+- [Autoscaling](https://devcenter.heroku.com/articles/scaling#autoscaling)
