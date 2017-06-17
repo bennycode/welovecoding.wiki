@@ -1,3 +1,8 @@
+## 2017-06-18 (Week 6)
+
+## 2017-06-11 Google Authentication (Week 5)
+- Implemented login using Google OAuth
+
 ## 2017-06-04 Data Transfer Objects (Week 4)
 
 ### Actions taken
