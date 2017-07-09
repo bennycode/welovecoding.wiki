@@ -1,3 +1,7 @@
+## 2017-07-02 Lazy Weekend (Week 8)
+
+## 2017-06-25 Lazy Weekend (Week 7)
+
 ## 2017-06-18 Authentication scopes (Week 6)
 
 - Created Google authentication scopes:
