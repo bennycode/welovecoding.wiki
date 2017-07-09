@@ -1,3 +1,7 @@
+## 2017-07-09 Frontend (Week 9)
+
+- Defined domains: http://localhost:8080/ (root) → http://localwelovecoding.com:8080/ (Virtual host) → https://welovecoding.herokuapp.com:80/ (Heroku domain) → http://wlc.rocks:80/ (Custom staging domain) → https://welovecoding.com:80/ (Custom production domain)
+
 ## 2017-07-02 Lazy Weekend (Week 8)
 
 ## 2017-06-25 Lazy Weekend (Week 7)
