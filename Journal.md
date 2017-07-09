@@ -1,4 +1,4 @@
-## 2017-06-18 (Week 6)
+## 2017-06-18 Authentication scopes (Week 6)
 
 - Created Google authentication scopes:
 - https://developers.google.com/resources/api-libraries/documentation/plus/v1/java/latest/com/google/api/services/plus/PlusScopes.html
