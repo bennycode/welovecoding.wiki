@@ -1,5 +1,9 @@
 ## 2017-06-18 (Week 6)
 
+- Created Google authentication scopes:
+- https://developers.google.com/resources/api-libraries/documentation/plus/v1/java/latest/com/google/api/services/plus/PlusScopes.html
+- https://developers.google.com/resources/api-libraries/documentation/youtube/v3/java/latest/com/google/api/services/youtube/YouTubeScopes.html
+
 ## 2017-06-11 Google Authentication (Week 5)
 - Implemented login using Google OAuth
 
