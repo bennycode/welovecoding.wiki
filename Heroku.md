@@ -26,6 +26,13 @@ heroku logs --source app --tail --app=welovecoding
 heroku logs --tail --app=welovecoding
 ```
 
+**Get log files**
+
+```bash
+heroku run bash --app=welovecoding
+less ./.npm/_logs/2017-07-11T08_26_18_056Z-debug.log
+```
+
 ## Environment variables
 
 **List all environment variables**
