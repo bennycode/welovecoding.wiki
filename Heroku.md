@@ -26,7 +26,7 @@ heroku logs --source app --tail --app=welovecoding
 heroku logs --tail --app=welovecoding
 ```
 
-**Get log files**
+**Get log files via bash**
 
 ```bash
 heroku run bash --app=welovecoding
